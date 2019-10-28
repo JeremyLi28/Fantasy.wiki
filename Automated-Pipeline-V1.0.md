@@ -17,6 +17,11 @@ The pipeline should has the following functionality:
 
 ## Data Crawling
 
+### Projection
+Projections from third party will be used in v1.0, below are comparison between different data source.
+#### Rotogrinders
+Rotogrinders' projection changed from free to require subscription (39.9$/month or 199$ whole season)
+
 ## Data Extraction
 
 ## Lineup Generation
