@@ -12,6 +12,7 @@ The pipeline should has the following functionality:
 * Basic unit test coverage, integration test coverage
 * Basic monitoring/alert set up
 * Basic release process
+* A dashboard to watch the performance.
 
 # Detailed Design
 
